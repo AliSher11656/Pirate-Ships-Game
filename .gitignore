@@ -1,0 +1,13 @@
+﻿# PHP junk
+vendor/
+*.log
+*.cache
+*.session
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
